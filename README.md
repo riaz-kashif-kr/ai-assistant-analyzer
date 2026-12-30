@@ -13,7 +13,7 @@ times = [1.2, 0.9, 8.5, 1.1, 1.0]
 4. Evaluate which metric better reflects a typical user's wait and whether the `8.5` value should be ignored.
 
 ## Output
-Running `response_times.py` produces:
+Running `01_response_times.ipynb` produces:
 
 ```text
 Average: 2.54
